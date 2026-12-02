@@ -1,10 +1,11 @@
-% Course descriptions from course_description.pdf and the Convex Optimization syllabus.
+% Course descriptions completed against the cited official department course pages.
+% Convex Optimization also uses the supplied syllabus and student-specified instructor.
 % Compile this file independently, or compile course_descriptions_template.tex for all groups.
 \documentclass[course_descriptions_template.tex]{subfiles}
 
 \begin{document}
 
-% Course information transcribed from course_description.pdf: Digital Communication.
+% Digital Communication: description and outline checked against the department page.
 \section{Digital Communication}
 
 \begingroup
@@ -18,22 +19,21 @@
 \endgroup
 
 \subsection*{Course description}
-The objective of this course is to familiarize students with the principles of digital communications, the concept of information capacity, source encoding and some coding schemes, channel encoding and its importance, different kinds of channel coding and performance analysis of various digital modulation techniques, optimal receiver design and its performance in AWGN channel, transmission through non-ideal and band-limited channel, the concept of ISI and pulse shaping, error analysis, analog transmission through digital systems, and so on.
+This course develops the information-theoretic and signal-space foundations of digital communication. Students study source and channel coding, evaluate digital modulation and optimal reception in additive white Gaussian noise, and analyze transmission through bandwidth-limited channels. Pulse shaping, intersymbol interference, equalization, and quantization connect theoretical limits with the design and performance of practical digital links.
 
 \subsection*{Course outline}
 \begin{itemize}
-  \item The main concepts in digital communications and its parameters
-  \item Information and capacity, Entropy, ...
-  \item Source coding and some techniques, Source modeling by Markov chain, ...
-  \item Shannon capacity and the importance of channel coding, capacity of AWGN channel, The concept of spread spectrum, Rate-distortion theory, ...
-  \item Channel coding techniques and their performance (Block code, cyclic code, CRC code, FEC, ARQ, ...)
-  \item Digital transmission through AWGN channel, Geometric representation of signals, digital modulations, ...
-  \item Optimum demodulator and detector, Correlator, and Matched filter
-  \item Error analysis in digital modulations
-  \item Transmission through band-limited communication channels
-  \item Pulse shaping and ISI, Nyquist Criterion, Precoding, Error analysis, ...
-  \item Equalizers, OFDMA, and its advantages, ...
-  \item Analog transmission through digital communication systems, Uniform and non-uniform quantization, Quantization noise, ...
+  \item Information measures, entropy, channel capacity, and rate-distortion concepts.
+  \item Source coding and source models based on Markov chains.
+  \item Shannon capacity, the AWGN channel, and introductory spread-spectrum concepts.
+  \item Channel coding: block and cyclic codes, CRC, forward error correction, and retransmission schemes.
+  \item Signal-space representations and digital modulation over AWGN channels.
+  \item Optimal demodulation and detection using correlators and matched filters.
+  \item Error-probability analysis for digital modulation schemes.
+  \item Transmission through nonideal, bandwidth-limited channels.
+  \item Pulse shaping, intersymbol interference, the Nyquist criterion, and precoding.
+  \item Equalization and orthogonal frequency-division multiple access.
+  \item Digital transmission of analog signals; uniform and nonuniform quantization and quantization noise.
 \end{itemize}
 
 \subsection*{References}
@@ -49,7 +49,7 @@ The objective of this course is to familiarize students with the principles of d
 
 \clearpage
 
-% Course information transcribed from course_description.pdf: Digital Signal Processing.
+% Digital Signal Processing: description and outline checked against the department page.
 \section{Digital Signal Processing}
 
 \begingroup
@@ -63,49 +63,21 @@ The objective of this course is to familiarize students with the principles of d
 \endgroup
 
 \subsection*{Course description}
-The objective of this course is to introduce students to the principles of digital signal processing and the design of discrete-time filters.
+This course develops methods for analyzing discrete-time signals and implementing digital filters. It connects Fourier and Z-transform descriptions of linear systems with sampling, rate conversion, and practical filter design. Students study FIR and IIR design methods, efficient transform algorithms, alternative implementation structures, and tools for frequency-domain and time-frequency analysis.
 
 \subsection*{Course outline}
 \begin{itemize}
-  \item Review of Signals \& Systems
-  \begin{itemize}
-    \item Discrete-Time Fourier Transform (DTFT) and its properties
-    \item Random Signals and Power Spectral Density
-  \end{itemize}
-  \item Review of Z-Transform \& its properties
-  \item Review of Sampling Theorem
-  \begin{itemize}
-    \item Nyquist-Theorem
-    \item Resampling (Up/Down Sampling)
-    \item Multi-rate Signal Processing, Polyphase representation, and Filterbanks
-    \item A-to-D Converters
-  \end{itemize}
-  \item Discrete Fourier Transform (DFT) and its properties
-  \item LTI Systems Analysis using Fourier and Z Transformations
-  \begin{itemize}
-    \item System Function, Inverse, Linear Phase
-    \item Relationship between System Response Amplitude and Phase
-    \item All-pass systems
-    \item Minimum-Phase Systems and their properties
-    \item Linear Phase Systems
-  \end{itemize}
-  \item Discrete-Time Filter Design
-  \begin{itemize}
-    \item IIR Filter Design: Review of Analog Filter Design (Butterworth, Chebyshev, ...)/ Analog Filter based, Filter Design (Impulse Invariance, Bilinear Transformation)
-    \item FIR Filter Design (Windowing, Frequency Sampling, Parks-McClellan)
-  \end{itemize}
-  \item Different Structures for System Implementation
-  \begin{itemize}
-    \item System representation with Flow-graphs
-    \item Direct, Cascade, Parallel, and Transposed Forms
-  \end{itemize}
-  \item Efficient Implementation Methods for DFT
-  \begin{itemize}
-    \item FFT-based Methods
-    \item Convolutional-based Methods
-  \end{itemize}
-  \item Frequency-Domain and Time-Frequency Analysis of Signals
-  \item Discrete Hilbert Transform
+  \item Discrete-time Fourier transforms, random signals, and power spectral density.
+  \item Z-transforms and their use in discrete-time system analysis.
+  \item Sampling, aliasing, analog-to-digital conversion, interpolation, and decimation.
+  \item Multirate processing, polyphase representations, and filter banks.
+  \item The discrete Fourier transform and its properties.
+  \item System functions, inverse systems, magnitude-phase relationships, all-pass systems, and minimum- and linear-phase behavior.
+  \item IIR design from analog prototypes, including Butterworth and Chebyshev filters, impulse invariance, and bilinear transformation.
+  \item FIR design using windows, frequency sampling, and Parks-McClellan methods.
+  \item Signal-flow graphs and direct, cascade, parallel, and transposed realizations.
+  \item Efficient DFT computation using FFT and convolution-based approaches.
+  \item Frequency-domain analysis, time-frequency representations, and the discrete Hilbert transform.
 \end{itemize}
 
 \subsection*{References}
@@ -124,13 +96,15 @@ The objective of this course is to introduce students to the principles of digit
 
 \section{Convex Optimization 1}
 
-% The instructor is specified by the student; no course code is given in the syllabus.
+% Instructor supplied by the student; course code verified against the department catalog.
 \begingroup
 \renewcommand{\arraystretch}{1.15}
 \begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Course code & 25-756 \\
   Credits & 3 \\
   Level & Undergraduate \\
   Instructor & Dr.~Amiri \\
+  Prerequisite & 25735 (Engineering Mathematics) \\
   Course format & Theoretical \\
   Subject group & Communications \\
   Co-requisite & None
@@ -162,6 +136,189 @@ Introduction to Python-based software packages for formulating and solving conve
 \end{itemize}
 
 \subsection*{Source}
-{\small \emph{Convex Optimization 1}, undergraduate syllabus, Communications group, revision 1402-1}
+{\small \emph{Convex Optimization 1}, undergraduate syllabus, Communications group, revision 1402-1; supplied file \nolinkurl{Convex optimization Syllabus.pdf}, pp. 1--2. The description and outline are translated and summarized from Persian. Catalog metadata and prerequisite: \url{https://www.ee.sharif.ir/en/courses/25756}.}
+
+\clearpage
+
+% Catalog course 25701; source details recorded in catalog_import_audit.json.
+\section{Digital Communications Lab}
+
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Course code & 25-701 \\
+  Credits & 1 \\
+  Level & Undergraduate \\
+  Prerequisite & 25763 (Digital Communications)
+\end{tabularx}
+\endgroup
+
+\subsection*{Course description}
+This laboratory applies digital communication principles through experiments with baseband transmission, passband modulation, and pulse-coded signals. Students examine line coding and eye diagrams, investigate the modulation and recovery of digitally transmitted data, and compare pulse-modulation and multiplexing techniques. The experiments connect waveform characteristics with the operation of practical digital communication links.
+
+\subsection*{Course outline}
+\begin{itemize}
+  \item Baseband transmission and RZ, NRZ, Manchester, and HDB3 line codes.
+  \item Duobinary signaling and eye-diagram interpretation.
+  \item ASK, FSK, and PSK modulator and demodulator experiments.
+  \item Delta modulation and linear and differential PCM.
+  \item PAM, PWM, and time-division multiplexing.
+\end{itemize}
+
+\subsection*{References}
+\begin{itemize}
+  \item Lab manuscript and Lab instruction manual
+\end{itemize}
+
+\subsection*{Source}
+{\small Sharif University of Technology, Department of Electrical Engineering: \url{https://www.ee.sharif.ir/en/courses/25701}.}
+
+\clearpage
+
+% Catalog course 25703; source details recorded in catalog_import_audit.json.
+\section{Digital Signal Processing Lab}
+
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Course code & 25-703 \\
+  Credits & 1 \\
+  Level & Undergraduate \\
+  Prerequisite & 25754 (Computer Structure and Microprocessor and Lab) and 25765 (Digital Signal Processing)
+\end{tabularx}
+\endgroup
+
+\subsection*{Course description}
+This laboratory introduces implementation of signal-processing applications on Texas Instruments TMS320 digital signal processors. Students develop fixed-point C programs, use the ETSI library, and work through the software and hardware development workflow in Code Composer Studio. Projects progress from simulation and compilation to execution and testing on available DSP boards and emulators.
+
+\subsection*{Course outline}
+\begin{itemize}
+  \item Fixed-point C arithmetic and ETSI library programming exercises.
+  \item TMS320 C2000, C5000, or C6000 development environments.
+  \item Code Composer Studio project creation, libraries, and compilation.
+  \item Board and emulator installation and program simulation.
+  \item Implementation, execution, and testing of signal-processing projects on hardware.
+\end{itemize}
+
+\subsection*{References}
+\begin{itemize}
+  \item Catalogs and documentation from Texas Instruments
+\end{itemize}
+
+\subsection*{Source}
+{\small Sharif University of Technology, Department of Electrical Engineering: \url{https://www.ee.sharif.ir/en/courses/25703}.}
+
+\clearpage
+
+% Catalog course 25746; source details recorded in catalog_import_audit.json.
+\section{Machine Learning and Vision Lab}
+
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Course code & 25-746 \\
+  Credits & 1 \\
+  Level & Undergraduate \\
+  Prerequisite & 25732 (Engineering Probability and Statistics) and 25742 (Signals and Systems) \\
+  Co-requisite & 25737 (Introduction to Machine Learning)
+\end{tabularx}
+\endgroup
+
+\subsection*{Course description}
+The laboratory develops practical machine-learning and computer-vision skills through Python experiments, using OpenCV for image and video processing. Students implement statistical learning methods, extract visual features, and test algorithms on camera-recorded data. Exercises connect regression and classification with image analysis, motion estimation, and neural-network recognition.
+
+\subsection*{Course outline}
+\begin{itemize}
+  \item Linear regression and principal component analysis.
+  \item Linear discriminant analysis and support-vector classification.
+  \item Image filtering, gradients, and edge detection.
+  \item LoG, Harris, and SIFT interest-point detection.
+  \item HOG, Gabor, and local-binary-pattern descriptors.
+  \item Optical flow and background subtraction.
+  \item Neural networks for handwritten-digit recognition.
+\end{itemize}
+
+\subsection*{References}
+\begin{itemize}
+  \item MLV Lab Manual, Sharif University of Technology, 2020
+\end{itemize}
+
+\subsection*{Source}
+{\small Sharif University of Technology, Department of Electrical Engineering: \url{https://www.ee.sharif.ir/en/courses/25746}.}
+
+\clearpage
+
+% Catalog course 25779; the official description and syllabus are network-security focused.
+\section{Data Communication Network}
+
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Course code & 25-779 \\
+  Credits & 3 \\
+  Level & Undergraduate and Postgraduate \\
+  Prerequisite & 25751 (Communication Systems)
+\end{tabularx}
+\endgroup
+
+\subsection*{Course description}
+This course examines threats to networked computer systems and the mechanisms used to protect communications and computing resources. Beginning with network reference models and security services, it develops cryptographic tools, authentication, and key distribution. Applications address email, Internet protocols, web services, operating systems, and databases, alongside malware, electronic payments, and public-key infrastructure.
+
+\subsection*{Course outline}
+\begin{itemize}
+  \item OSI and TCP/IP models, security services, attacks, remote access, and firewalls.
+  \item Symmetric encryption, block-cipher modes, and public-key cryptography.
+  \item Hashing, authentication, key distribution, and Kerberos.
+  \item Email security, including S/MIME, and IP and web security.
+  \item Operating-system and database security.
+  \item Malware, cybercrime, electronic payment systems, and PKI.
+\end{itemize}
+
+\subsection*{References}
+\begin{itemize}
+  \item W. Stallings, Cryptography and Network Security: Principles and Practice.
+  \item C. P. Pfleeger, Security in Computing.
+\end{itemize}
+
+\subsection*{Source}
+{\small Sharif University of Technology, Department of Electrical Engineering: \url{https://www.ee.sharif.ir/en/courses/25779}.}
+
+\clearpage
+
+% Catalog course 25874; source details recorded in catalog_import_audit.json.
+\section{Fundamentals of Cryptography and Network Security}
+
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Course code & 25-874 \\
+  Credits & 3 \\
+  Level & Undergraduate \\
+  Prerequisite & 25751 (Communication Systems)
+\end{tabularx}
+\endgroup
+
+\subsection*{Course description}
+This course develops cryptographic techniques and layered security mechanisms for networked systems. Students learn to evaluate threats and security goals, select tools for confidentiality and authentication, and analyze network security architectures. The course connects mathematical cryptography with deployed protocols and access control, with selected topics extending to wireless networks, privacy, and the Internet of Things.
+
+\subsection*{Course outline}
+\begin{itemize}
+  \item Adversaries, security goals, stream and block ciphers, DES, and AES.
+  \item RSA, Diffie-Hellman, hashes, MACs, and digital signatures.
+  \item Zero-knowledge and secret-sharing homework topics.
+  \item PKI, authentication, Kerberos, and access control.
+  \item TLS, HTTPS, SSH, email security, and IPsec.
+  \item Firewalls and intrusion detection.
+  \item Optional wireless, privacy-preserving, and IoT security topics.
+\end{itemize}
+
+\subsection*{References}
+\begin{itemize}
+  \item William Stallings, Cryptography and Network Security Principles and Practices, 7th Edition, Pearson, 2016
+  \item Matt Bishop, Computer Security: Art and Science, Addison-Wesley, 2003
+\end{itemize}
+
+\subsection*{Source}
+{\small Sharif University of Technology, Department of Electrical Engineering: \url{https://www.ee.sharif.ir/en/courses/25874}.}
 
 \end{document}
