@@ -1,0 +1,366 @@
+% Course descriptions from the supplied course_description.pdf.
+% Compile this file independently, or compile course_descriptions_template.tex for all groups.
+\documentclass[course_descriptions_template.tex]{subfiles}
+
+\begin{document}
+
+% Course information transcribed from course_description.pdf: Microprocessor System Design.
+\section{Microprocessor System Design}
+
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Course code & 25-771 \\
+  Credits & 3 \\
+  Level & Undergraduate \\
+  Prerequisite & 25754 (Computer Structure and Microprocessor and Lab)
+\end{tabularx}
+\endgroup
+
+\subsection*{Course description}
+In this course, the design of microprocessor systems is examined. This review includes the study of hardware, software and the connection of peripheral hardware. AVR and PIC microcontrollers and ARM microprocessors and X86 family microprocessors are studied. First, the hardware structure of the ATMEGA32 microcontroller processor and the relevant assembly language instructions, and then the internal peripheral hardware around the processor are studied in detail. The PIC18F458 microcontroller is also reviewed as another example of widely used microcontrollers and its major structural differences with AVR are shown. Today, ARM microprocessors are used as one of the most important microprocessors in advanced microcontrollers. Therefore, the structure of these microprocessors and its working modes along with the relevant instructions in assembly language are examined in the next section. Intel's X86 family of microprocessors is the most important processor used in today's computers. In the final part of the course, these microprocessors and how to evolve in the details of their structure and function are examined.
+
+\subsection*{Course outline}
+\begin{itemize}
+  \item Computers
+  \begin{itemize}
+    \item The internal structure of the computer and its components
+    \item Types of semiconductor memory and memory connection to the central processor
+    \item Central processor components and how it works
+    \item The difference between Harvard and von Neumann structures and their suitability for microcontrollers and microprocessors
+    \item The difference between microcontrollers and microprocessors
+  \end{itemize}
+  \item AVR microcontrollers
+  \begin{itemize}
+    \item Getting to know AVR microcontrollers and their families
+    \item The structure of AVR microcontrollers and their assembly programming
+    \item General registers and registers related to I/O, machine cycles and instruction execution time
+    \item Calculation instructions and program flow control instructions
+    \item Commands related to I/O ports and addressing types to access data
+    \item Connecting ATMEGA32 microcontroller bases, fuses and microcontroller programming methods
+    \item Peripheral parts of ATMEGA32 microcontroller, how they work, use and programming related to them:
+    \begin{itemize}
+      \item Timers and Counters
+      \item Interrupts and their advantage
+      \item RS232 serial communication
+      \item How to connect the keyboard and external LCD display to the microcontroller and how to use them
+      \item Microcontroller's internal analog-to-digital converter and use it to connect the microcontroller's input to the sensors
+      \item External tool for connecting microcontroller output to controlled industrial devices
+      \item Creating pulses with variable width (PWM) to control industrial devices
+      \item Internal hardware and SPI communication protocol and connection to MAX7221 for display control
+      \item Internal hardware and I2C communication protocol and connection to DS1307 timer
+    \end{itemize}
+  \end{itemize}
+  \item PIC microcontrollers
+  \begin{itemize}
+    \item Familiarity with PIC microcontrollers and their families
+    \item Internal structure of PIC microcontrollers and assembly language
+    \item PIC18F458 microcontroller and its internal structure
+    \begin{itemize}
+      \item Role of WREG register and destination of processed data compared to AVR microcontrollers
+      \item STACK memory and its difference with AVR microcontroller
+      \item Using a smaller Data Address Space to reduce instruction bits
+      \item Using the memory bank switch (Register Bank Switching) and the role of the BSR register
+      \item Indirect Data Addressing
+    \end{itemize}
+  \end{itemize}
+  \item ARM microprocessors
+  \begin{itemize}
+    \item Familiarity with ARM microprocessors and its history
+    \item Three processor states (ARM, Thumb, Jazelle States) and the difference in instructions and their sizes
+    \item Checking the processor performance (and comparing with the processor performance in the AVR microcontroller)
+    \begin{itemize}
+      \item Processor registers
+      \item Seven operation modes of the processor, Privilege and accessible registers in each mode
+      \item Check flags and CPSR and SPSR registers
+      \item The operation of the processor when an exception occurs (Exception Handling) including interrupts
+      \item The ability to control the conditional execution of all commands by the programmer
+      \item The ability to control the updating of flags (Flags Update) during the execution of commands by the programmer
+      \item Branch \& Call command with return and no return
+      \item Data processing instructions and role of Barrel Shifter in second operand and immediate value
+      \item Addressing and accessing data in memory (Data Memory Access)
+      \item Software Interrupts
+      \item Checking branches with nested subroutine calls
+      \item Getting to know the Thumb instruction set
+    \end{itemize}
+  \end{itemize}
+  \item Intel X86 family microprocessors
+  \begin{itemize}
+    \item Familiarity with X86 microprocessors and its history
+    \item Available memory sizes for various processor families, from 8086 to Pentium and Real Mode
+    \item Application of different parts of memory for a computer based on 8086 processor and DOS operating system
+    \item Examining the structure and operation of processors from 8086 to 80486 (and comparing with the operation of the processor in the AVR microcontroller)
+    \begin{itemize}
+      \item General purpose registers of the processor and parts of their special applications
+      \item Special purpose registers include Flags, SP, IP
+      \item Check the flags in the Flags register
+      \item Segment Registers and how to address memory in Real Mode
+      \item Checking the Protected Mode of the processor and how to address the memory using the segment definition table
+      \item Introduction of Program Invisible registers to increase memory access speed in Protected mode
+      \item Memory paging for more flexible addressing
+      \item Methods of addressing data memory and using the MOVE command, for example (register, direct, ...)
+      \item Addressing code memory with branch instructions (JMP, CALL)
+      \item Stack memory access with PUSH and POP commands
+      \item Check how to convert commands to machine language for MOVE command for example
+      \item Checking various commands like..., MOVZX, POP, LEA for easy data transfer
+      \item String Data Transfer Instructions, D flag and pointers
+      \item Further review of assembly language for X86 processors
+      \item Examining multiplication and division instructions in X86 processors and referring to simple logical arithmetic instructions
+      \item Review of Bit Scan commands and string comparisons (String Comparisons)
+      \item Review of program flow control, Call, Jump and interrupts commands
+      \item Checking the processor performance (and comparing with the processor performance in the AVR microcontroller)
+    \end{itemize}
+    \item Examining the structure and function of Pentium and Pentium Pro processors
+    \begin{itemize}
+      \item Memory structure and I/O
+      \item Branch Prediction
+      \item Cache memory structure
+      \item Superscalar architecture structure
+      \item Special registers
+      \item Features of the Pentium Pro processor
+    \end{itemize}
+    \item Investigating the structure and function of Pentium II, III, 4 and Core2 processors
+    \begin{itemize}
+      \item Memory structure and I/O
+      \item Set of registers
+      \item Hyper Threading technology
+      \item Multi Core Technology
+      \item CPUID
+      \item Model-Specific Registers
+      \item Performance-Monitoring Registers
+      \item 64 bit technology
+    \end{itemize}
+  \end{itemize}
+\end{itemize}
+
+\subsection*{References}
+\begin{itemize}
+  \item M. Mazidi, S. Naimi, S. Naimi, AVR Microcontroller and Embedded Systems, Prentice Hall, 2010
+  \item M. Mazidi, R. McKinlay, D. Causey, PIC Microcontroller and Embedded Systems, Pearson Education,
+  \item A. Sloss, D. Symes, C. Wright, ARM System Developer's Guide, Morgan Kaufmann, 2004
+  \item B. B. Brey, The Intel Microprocessors, 8th Edition, Prentice Hall, 2008
+\end{itemize}
+
+\subsection*{Source}
+{\small Sharif Electrical Engineering Department, \url{https://www.ee.sharif.ir/en/courses/25771}.}
+
+\clearpage
+
+% Course information transcribed from course_description.pdf: ASIC/FPGA System Design.
+\section{ASIC/FPGA System Design}
+
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Course code & 25-776 \\
+  Credits & 3 \\
+  Level & Undergraduate \\
+  Prerequisite & 25754 (Computer Structure and Microprocessor and Lab)
+\end{tabularx}
+\endgroup
+
+\subsection*{Course description}
+The purpose of this course is to familiarize students with the process of designing digital circuits using CAD tools in detail. It covers the design of digital circuits and systems based on FPGA and ASIC methodologies, as well as an examination of the architecture of programmable devices such as CPLD and FPGA using the Verilog language. The course includes functional simulation, logical synthesis, and implementation on the FPGA, as well as physical design of ASIC designs.
+
+\subsection*{Course outline}
+\begin{itemize}
+  \item Introduction to programmable logic devices (SPLD, CPLD, and FPGA)
+  \item Top-Down Design methodologies
+  \item Introduction to the hardware description language Verilog
+  \item Implementation of synthesizable digital circuits based on Verilog; optimization techniques, technical recommendations
+  \item Modeling of combinational and sequential circuits
+  \item Finite State Machines (FSM)
+  \item Basic and advanced simulation and performance testing
+  \item Hardware synthesis for FPGA \& ASIC
+  \item Clock Domain Crossing (CDC) and Reset Domain Crossing (RDC) considerations
+  \item Implementation stages using software tools like ISE
+  \item Behavior and logic of synthesis algorithms for circuits
+\end{itemize}
+
+\subsection*{References}
+\begin{itemize}
+  \item V. P. Heruing and H. F Jordan, Computer Systems Architecture, 2nd Edition, Prentice Hall, 2004
+  \item Frank Vahid, Digital design, Preview Edition, John Wiley \& Sons, 2006
+  \item M. J. S. Smith, Application-specific Integrated Circuits, Addison Wesley Professional, 1997
+\end{itemize}
+
+\subsection*{Source}
+{\small Sharif Electrical Engineering Department, \url{https://www.ee.sharif.ir/en/courses/25776}.}
+
+\clearpage
+
+% Course information transcribed from course_description.pdf: Embedded Systems.
+\section{Embedded Systems}
+
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Course code & 25-778 \\
+  Credits & 3 \\
+  Level & Undergraduate and Postgraduate \\
+  Prerequisite & 25754 (Computer Structure and Microprocessor and Lab)
+\end{tabularx}
+\endgroup
+
+\subsection*{Course description}
+The purpose of this course is to acquaint electrical engineers with the components and types of embedded systems, design, implementation and evaluation of embedded and real-time systems.
+
+\subsection*{Course outline}
+\begin{itemize}
+  \item Embedded systems, definition and classification
+  \item Components of embedded systems
+  \item Embedded system design considerations
+  \item Modeling, simulation and evaluation of embedded systems
+  \item Types of embedded systems based on the type of processor and operating system
+  \item Real-time embedded systems
+  \item Prominent processors in today's embedded systems and their structure and architecture
+  \begin{itemize}
+    \item ARM Cortex M processors
+    \item ARM Cortex A processors
+    \item ARM Cortex R processors
+    \item TI C6000 family DSP processors
+  \end{itemize}
+  \item Processor selection rules and the role of the operating system
+  \item Software implementation
+  \begin{itemize}
+    \item Firmware implementation in C language and assembler
+    \item Code optimization
+    \item Software implementation tools for ARM and DSP processors
+    \item ARM Cortex A processors
+    \item ARM Cortex R processors
+    \item TI C6000 family DSP processors
+  \end{itemize}
+  \item Algorithm mapping to processors structure
+  \begin{itemize}
+    \item Code optimization
+    \item Implementation techniques and standards
+  \end{itemize}
+  \item Numerical problems
+  \begin{itemize}
+    \item Quantization and overflow
+    \item Floating point implementation
+    \item Fixed point implementation
+    \item Code optimization
+    \item Software implementation tools for ARM and DSP processors
+    \item ARM Cortex A processors
+    \item ARM Cortex R processors
+    \item TI C6000 family DSP processors
+  \end{itemize}
+  \item Memory and its management and multi-core processors
+  \item Side circuits and interface circuits
+  \item Embedded systems based on Linux
+  \begin{itemize}
+    \item Open source hardware and software designs
+    \item Linux operating system components and boot mechanism
+    \item Programming and implementation in Linux environment
+    \item Various Linux software libraries
+  \end{itemize}
+  \item Different applications of embedded systems and implementation
+  \begin{itemize}
+    \item Embedded control systems
+    \item Embedded audio and video systems
+    \item Telecommunication and network systems
+    \item Hardware and software security
+    \item Internet of Things systems, network standards and security
+  \end{itemize}
+\end{itemize}
+
+\subsection*{References}
+\begin{itemize}
+  \item M. Wolf, High Performance Embedded Computing, Morgan Kauffmann, 2nd Edition, 2014
+  \item P. Barry, P. Crowley, Modern Embedded Computing, Elsevier, 2012
+  \item X. Fan, Real-Time Embedded Systems, Elsevier, 2015
+  \item Real-Time Embedded Systems, Open-Source Operating Systems Perspective, CRC Press, 2012
+  \item D. Abbot, Linux for Embedded and Real-Time Applications, 3rd Edition, Elsevier, 2013
+  \item D. Molloy, Exploring Beaglebone, Wiley, 2015
+  \item D. Molloy, Exploring Raspbery Pi, Wiley, 2016
+  \item L. D. Pyeat, Modern Assembly Language Programming with the ARM Processor, Elsevier, 2016
+  \item TI Teaching ROMs: \url{www.ti.com}
+\end{itemize}
+
+\subsection*{Source}
+{\small Sharif Electrical Engineering Department, \url{https://www.ee.sharif.ir/en/courses/25778}.}
+
+\clearpage
+
+% Course information transcribed from course_description.pdf: Digital Electronics.
+\section{Digital Electronics}
+
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Course code & 25-262 \\
+  Credits & 3 \\
+  Level & Postgraduate \\
+  Prerequisite & 25032 (Electronics 2)
+\end{tabularx}
+\endgroup
+
+\subsection*{Course description}
+This course covers topics such as NMOS and CMOS logic gates, their DC responses, and transient behaviors. It also includes traditional CMOS design, transmission gates, and fully differential CMOS logic circuits. Additionally, timing and I/O aspects in CMOS, bipolar and BiCMOS logic gates, and complete latch and flip-flop circuits at the transistor level are examined. The course also addresses the design of synchronous logic systems and the physics and manufacturing processes of CMOS components. These topics help students thoroughly grasp the principles of digital circuit design and analysis.
+
+\subsection*{Course outline}
+\begin{itemize}
+  \item Simple NMOS and CMOS logic gates, their DC responses, and transient behavior
+  \item Traditional CMOS design
+  \item Transmission gates and fully differential CMOS logic circuits
+  \item Timing and I/O aspects in CMOS
+  \item Bipolar and BiCMOS logic gates
+  \item Complete latch and flip-flop circuits (transistor-level implementation of various flip-flops)
+  \item Design of synchronous logic systems
+  \item Physics and fabrication process of CMOS components
+\end{itemize}
+
+\subsection*{References}
+\begin{itemize}
+  \item K. Martin, Digital Integrated Circuit Design
+  \item Hodges, Jackson, Digital Integrated Circuit Design
+\end{itemize}
+
+\subsection*{Source}
+{\small Sharif Electrical Engineering Department, \url{https://www.ee.sharif.ir/en/courses/25262}.}
+
+\clearpage
+
+% Course information transcribed from course_description.pdf: Microprocessor Systems Laboratory.
+\section{Microprocessor Systems Laboratory}
+
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Course code & 25-723 \\
+  Credits & 1 \\
+  Level & Undergraduate \\
+  Prerequisite & 25771 (Microprocessor Systems Design)
+\end{tabularx}
+\endgroup
+
+\subsection*{Course description}
+This course serves as a practical introduction to working with different microprocessor based boards, in specific, ARM, Nios, and MircoBlaze based systems.
+
+\subsection*{Course outline}
+\begin{itemize}
+  \item ARM Labs:
+  \begin{itemize}
+    \item Introduction
+    \item Connecting with I/O devices
+    \item Voice generation
+  \end{itemize}
+  \item MicroBlaze Labs:
+  \begin{itemize}
+    \item Introduction
+    \item Connecting with I/O devices
+    \item Adding custom module to the processor
+  \end{itemize}
+  \item Nios Labs:
+  \begin{itemize}
+    \item Introduction
+    \item Connecting with the sound module
+    \item Connecting with the camera
+  \end{itemize}
+\end{itemize}
+
+\subsection*{Source}
+{\small Sharif Electrical Engineering Department, \url{https://www.ee.sharif.ir/en/courses/25723}.}
+
+\end{document}

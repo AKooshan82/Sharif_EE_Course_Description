@@ -1,0 +1,115 @@
+% COURSE DESCRIPTIONS -- MAIN DOCUMENT
+% Compile this file to build the complete course list and all nine groups.
+% Edit the subject subfiles listed at the end of this document.
+% Each subfile can also be compiled independently using the subfiles package.
+% Course information follows supplied materials and the cited official department catalog.
+% Fields absent from that source have not been added.
+% Replace StudentName below with your own full name.
+% Compile with pdfLaTeX (Overleaf's default) or Tectonic.
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=21mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{array,tabularx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{subfiles}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+% ---------- STUDENT DETAILS: EDIT HERE ----------
+\newcommand{\StudentName}{[Your full name]}
+\newcommand{\UniversityName}{Sharif University of Technology}
+\newcommand{\DegreeProgram}{Electrical Engineering}
+
+% ---------- DOCUMENT STYLE ----------
+\definecolor{accent}{HTML}{203E56}
+% Change this color to 000000 when you want all filled-in text in black.
+\definecolor{placeholdergray}{HTML}{626870}
+\newcommand{\placeholder}[1]{\textcolor{placeholdergray}{#1}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist[itemize]{leftmargin=1.4em,itemsep=1pt,topsep=2pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.4em,itemsep=1pt,topsep=2pt,parsep=0pt}
+\titleformat{\part}[display]{\Large\bfseries\color{accent}}
+  {\partname~\thepart}{3pt}{}
+\titlespacing*{\part}{0pt}{0pt}{12pt}
+\titleformat{\section}{\large\bfseries\color{accent}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{13pt}{7pt}
+\titlespacing*{\subsection}{0pt}{9pt}{3pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\StudentName}
+\fancyhead[R]{\small Course Descriptions}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0pt}
+\hypersetup{pdftitle={Course Descriptions}}
+\renewcommand{\contentsname}{List of Courses}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{2em}
+
+\begin{document}
+\thispagestyle{plain}
+
+{\LARGE\bfseries\color{accent} Course Descriptions}\par
+\vspace{4pt}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}l X@{}}
+  Student    & \StudentName \\
+  University & \UniversityName \\
+  Program    & \DegreeProgram
+\end{tabularx}
+
+\vspace{8pt}
+This document presents course descriptions for Electrical Engineering and related
+subjects at Sharif University of Technology. Sources and references accompany each
+entry. Credits are reported in the university's original units where available.
+
+\tableofcontents
+\clearpage
+
+\part{Common Courses}
+\subfile{common.tex}
+
+\clearpage
+\part{Digital Systems}
+\subfile{Digital.tex}
+
+\clearpage
+\part{Communication Systems}
+\subfile{CommunicationSys.tex}
+
+\clearpage
+\part{Electronics}
+\subfile{electronics.tex}
+
+\clearpage
+\part{Control and Dynamic Systems}
+\subfile{control.tex}
+
+\clearpage
+\part{Electrical Energy Systems (Power)}
+\subfile{power.tex}
+
+\clearpage
+\part{Microwaves and Photonics}
+\subfile{photonics.tex}
+
+\clearpage
+\part{Biomedical Engineering}
+\subfile{bio.tex}
+
+\clearpage
+\part{Graduate Courses}
+\subfile{GradCourses.tex}
+
+\end{document}

@@ -1,0 +1,245 @@
+% Graduate-course grouping requested by the student.
+% The level labels follow that grouping; source-offering dates identify the materials,
+% rather than asserting the student's enrollment dates.
+% Course codes and credit counts are included only when supported by the sources.
+% Compile this file independently, or compile the main document for all groups.
+\documentclass[course_descriptions_template.tex]{subfiles}
+
+\begin{document}
+
+\section{Deep Reinforcement Learning}
+
+% The course website does not state a course code or credit count.
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Level & Graduate \\
+  Instructor & Mohammad Hossein Rohban \\
+  Source offering & Spring 2025
+\end{tabularx}
+\endgroup
+
+\subsection*{Course description}
+This course develops methods for learning sequential decisions from interaction and reward. It connects classical reinforcement learning with neural function approximation, combining practical algorithm development with theoretical analysis. Later topics address learning from demonstrations and fixed datasets, coordination between agents, and adaptation across tasks.
+
+\subsection*{Course outline}
+\begin{itemize}
+  \item Agent-environment interaction, returns, policies, and state and action values.
+  \item Bellman equations; dynamic programming, policy iteration, and value iteration.
+  \item Monte Carlo estimation and temporal-difference learning; SARSA, Q-learning, and on-policy versus off-policy methods.
+  \item Policy gradients, REINFORCE, variance reduction, and actor-critic methods.
+  \item Neural reinforcement-learning methods and theoretical analysis of value and policy estimation.
+  \item Dynamics learning and planning; Dyna-style methods and modern model-based algorithms.
+  \item Multi-armed bandits and exploration strategies.
+  \item Imitation learning and inverse reinforcement learning.
+  \item Offline learning, multi-agent methods, hierarchical policies, and meta reinforcement learning.
+\end{itemize}
+
+\subsection*{Teaching and assessment}
+Lectures are supported by recitations, implementation workshops, and assignments. The published assessment allocates 35\% to homework, 25\% to a midterm, 35\% to a final examination, and 5\% to a poster presentation; optional activities provide bonus credit.
+
+\subsection*{References}
+\begin{itemize}
+  \item R. S. Sutton and A. G. Barto, \emph{Reinforcement Learning: An Introduction}, 2nd edition, MIT Press, 2018.
+  \item Course lecture summaries and notes on value-based, policy-based, and model-based methods.
+\end{itemize}
+
+\subsection*{Source}
+{\small Sharif University of Technology, \emph{Deep Reinforcement Learning}, Spring 2025: \url{https://deeprlcourse.github.io/}. Supporting notes: \url{https://deeprlcourse.github.io/course_notes/value-based/}, \url{https://deeprlcourse.github.io/course_notes/policy-based/}, and \url{https://deeprlcourse.github.io/course_notes/model-based/}.}
+
+\clearpage
+
+\section{Estimation Theory}
+
+% The source's 25163-1 includes the class-section suffix; the course code is 25-163.
+% No credit count is stated in the supplied handout.
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Course code & 25-163 \\
+  Level & Graduate \\
+  Instructors & Ruhollah Amiri and Mohammad Mahdi Mojahedian \\
+  Source offering & Spring 2025 (academic year 1403--04)
+\end{tabularx}
+\endgroup
+
+\subsection*{Course description}
+Estimation Theory develops classical and Bayesian approaches to inferring unknown parameters from noisy observations. The course studies estimator construction, optimality criteria, and performance bounds, then extends these ideas to recursive state estimation and simulation-based inference. Selected topics connect estimation with information theory, machine learning, and empirical Bayes methods.
+
+\subsection*{Course outline}
+\begin{itemize}
+  \item Classical parameter estimation:
+  \begin{itemize}
+    \item Minimum-variance unbiased estimation and classical estimation bounds, including the Cram\'er-Rao bound.
+    \item Linear models, sufficient statistics, and best linear unbiased estimation.
+    \item Maximum-likelihood estimation and the expectation-maximization algorithm.
+    \item Least-squares estimation and the method of moments.
+  \end{itemize}
+  \item Bayesian parameter estimation:
+  \begin{itemize}
+    \item Bayesian inference, linear Bayesian estimators, and Bayesian estimation bounds.
+    \item Linear Kalman filtering and nonlinear extensions, including EKF and UKF.
+    \item Monte Carlo methods and particle filtering.
+  \end{itemize}
+  \item Selected topics:
+  \begin{itemize}
+    \item Connections between information theory and estimation.
+    \item Bayesian estimation and machine learning.
+    \item Stein's phenomenon and empirical Bayes methods.
+  \end{itemize}
+\end{itemize}
+
+\subsection*{Assessment}
+Eight written problem sets contribute 15\%, a computer assignment contributes 15\%, the midterm contributes 30\%, and the final examination contributes 40\% of the total grade.
+
+\subsection*{References}
+\begin{itemize}
+  \item S. M. Kay, \emph{Fundamentals of Statistical Signal Processing: Estimation Theory}, Prentice Hall, 1993 (main reference).
+  \item H. L. Van Trees, \emph{Detection, Estimation, and Modulation Theory}, Part I.
+  \item G. Casella and R. L. Berger, \emph{Statistical Inference}.
+  \item C. M. Bishop, \emph{Pattern Recognition and Machine Learning}, Springer, 2006.
+  \item T. M. Cover and J. A. Thomas, \emph{Elements of Information Theory}, Wiley, 2006.
+\end{itemize}
+
+\subsection*{Source}
+{\small R. Amiri and M. M. Mojahedian, \emph{Estimation Theory: Course Information}, Department of Electrical Engineering, Sharif University of Technology}
+
+\clearpage
+
+\section{Deep Generative Models}
+
+% The supplied logistics slides do not state a course code or credit count.
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Level & Graduate \\
+  Instructor & Sajjad Amini \\
+  Source offering & Fall 2026 \\
+  Prerequisite knowledge & Probability and statistics, linear algebra, machine learning, and deep learning
+\end{tabularx}
+\endgroup
+
+\subsection*{Course description}
+This course develops the foundations, training methods, and applications of deep generative modeling. It compares major model families and their suitability for different data modalities, emphasizing theoretical principles alongside implementation. Coursework connects probabilistic modeling and optimization with image-oriented programming tasks, inverse problems, and evaluation of generated outputs.
+
+\subsection*{Course outline}
+\begin{itemize}
+  \item Introduction and foundations of generative modeling, with a brief probability and statistics review.
+  \item Deep autoregressive models.
+  \item Variational autoencoders.
+  \item Normalizing flow models.
+  \item Generative adversarial networks.
+  \item Energy-based models.
+  \item Diffusion models.
+  \item Inverse problems.
+  \item Evaluation methods for generative models.
+\end{itemize}
+
+\subsection*{Teaching and assessment}
+The course combines theory-focused lectures with five homework assignments containing theoretical and programming components, including experiments on toy datasets and image-related tasks. Assessment comprises homework (30\%), a project (20\%), a midterm (20\%), and a final examination (30\%).
+
+\subsection*{References}
+\begin{itemize}
+  \item K. P. Murphy, \emph{Probabilistic Machine Learning: Advanced Topics}, MIT Press, 2023.
+  \item C. Bishop and H. Bishop, \emph{Deep Learning: Foundations and Concepts}, Springer.
+  \item J. M. Tomczak, \emph{Deep Generative Modeling}, Springer, 2022.
+  \item C. H. Lai, Y. Song, D. Kim, Y. Mitsufuji, and S. Ermon, \emph{The Principles of Diffusion Models}, arXiv:2510.21890, 2025.
+  \item S. Ermon, \emph{Deep Generative Models} (CS236), Stanford University, 2023.
+  \item P. Abbeel, P. Chen, J. Ho, and A. Srinivas, \emph{Deep Unsupervised Learning} (CS294-158), University of California, Berkeley, 2020.
+\end{itemize}
+
+\subsection*{Source}
+{\small S. Amini, \emph{Course Logistics: Deep Generative Models}, Department of Electrical Engineering, Sharif University of Technology; supplied slide deck \nolinkurl{DGM_L00_Logistics (2).pdf}, especially slides 4--7 and 12. Topics follow the published course timeline.}
+
+\clearpage
+
+\section{High-Dimensional Probability}
+
+% The handouts' 25841-1 includes a class-section suffix; the course code is 25-841.
+% No credit count is stated in the consulted assignments and project brief.
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Course code & 25-841 \\
+  Level & Graduate \\
+  Source offering & Fall 2025 (academic year 1404--05)
+\end{tabularx}
+\endgroup
+
+\subsection*{Course description}
+This course studies probabilistic tools for understanding random objects and statistical procedures in high-dimensional spaces. The supplied assignments develop concentration inequalities, geometric discretization, random-matrix bounds, and the behavior of stochastic-process suprema. Applications connect these tools to randomized algorithms, empirical distributions, sparse models, and generalization in machine learning. A research project extends the course concepts to a new problem.
+
+\subsection*{Course outline}
+\begin{itemize}
+  \item Sub-Gaussian and sub-exponential random variables: tail bounds, exponential moments, moment growth, and squares of sub-Gaussian variables.
+  \item Hoeffding, Bernstein, and Chernoff-type bounds; sharp binomial-tail estimates and relative entropy.
+  \item Upper and lower bounds for maxima of random variables; Khintchine inequalities and random linear combinations.
+  \item Covering and packing numbers, epsilon-nets, metric entropy, and high-dimensional geometric arguments.
+  \item Sub-Gaussian random vectors and matrices, isotropy, operator-norm estimates, and covariance concentration.
+  \item Variance and concentration tools, including Efron-Stein and Poincar\'e inequalities and concentration of Lipschitz functions of Gaussian vectors.
+  \item Gaussian complexity, including bounds for sparse-vector classes.
+  \item Chaining and Dudley's entropy bound for sub-Gaussian processes and parameterized function classes.
+  \item Empirical distributions and dimension-dependent convergence in Wasserstein distance.
+  \item Applications to planted-clique detection, amplification of randomized algorithms, and random graphs.
+  \item Generalization bounds for autoregressive language models using covering numbers and chaining.
+\end{itemize}
+
+\subsection*{Coursework and research project}
+The supplied coursework includes three proof-based problem sets. The project has two phases: a literature study culminating in a two-page proposal and presentation, followed by research on a proposed problem and a final paper of up to five pages with a presentation. Projects may be undertaken individually or in groups of at most two students.
+
+\subsection*{Supporting references}
+\begin{itemize}
+  \item R. Vershynin, \emph{High-Dimensional Probability: An Introduction with Applications in Data Science}, Cambridge University Press.
+  \item R. van Handel, \emph{Probability in High Dimension}, APC 550 lecture notes, Princeton University, December 2016.
+\end{itemize}
+
+
+\clearpage
+
+\section{Wireless Communication}
+
+% The homework header gives 25191-1, where -1 identifies the class section.
+% The supplied notes and homework sheets do not state a credit count.
+\begingroup
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{3.7cm} >{\raggedright\arraybackslash}X@{}}
+  Course code & 25-191 \\
+  Level & Graduate \\
+  Instructors & Ruhollah Amiri and Mohammad Mahdi Mojahedian \\
+  Source offering & Spring 2026 (academic year 1404--05)
+\end{tabularx}
+\endgroup
+
+\subsection*{Course description}
+This course studies the modeling, performance analysis, and design of wireless communication systems. It develops propagation and fading models, detection and diversity techniques, and information-theoretic limits before examining single-user and multiuser multiple-antenna systems. Advanced material covers massive MIMO, channel estimation, random-matrix methods, delay-Doppler signaling, and emerging architectures such as cell-free systems, extremely large antenna arrays, and reconfigurable intelligent surfaces.
+
+\subsection*{Course outline}
+\begin{itemize}
+  \item Wireless propagation and link budgets: free-space and empirical path-loss models, two-ray propagation, log-normal shadowing, and coverage calculations.
+  \item Small-scale fading: multipath and Doppler effects, scattering functions, delay spread, coherence time and bandwidth, and Rayleigh and Rician channel models.
+  \item Discrete-time flat-fading models, maximum-likelihood detection, bit-error probability in AWGN and fading channels, and outage analysis.
+  \item Receive diversity: selection, equal-gain, and maximal-ratio combining; diversity order and error-performance analysis.
+  \item Interference-aware combining, noise whitening, SINR maximization, and minimum-mean-square-error reception.
+  \item Transmit diversity and antenna-array beamforming, maximal-ratio transmission, and Alamouti space-time coding.
+  \item Channel capacity and power allocation: mutual information, AWGN capacity, ergodic and outage capacity, channel-state information, and water-filling.
+  \item MIMO modeling, singular-value decomposition, eigenmode transmission, spatial multiplexing, the diversity-multiplexing tradeoff, and space-time code design criteria.
+  \item MIMO detection using maximum likelihood, zero forcing, MMSE filtering, and successive interference cancellation; spatial correlation and angular-domain channel models.
+  \item Multiuser communications: multiple-access and broadcast capacity regions, superposition coding, interference cancellation, NOMA, dirty-paper coding, linear precoding, block diagonalization, and uplink-downlink duality.
+  \item Orthogonal time-frequency space (OTFS) signaling: delay-Doppler channel representations, time-frequency transforms, and their connection to OFDM in rapidly varying channels.
+  \item Massive MIMO: TDD operation and reciprocity, channel hardening, favorable propagation, pilot-based MMSE channel estimation, linear detection and precoding, achievable spectral efficiency, and pilot contamination.
+  \item Random-matrix tools for large antenna systems: the Marchenko-Pastur law, Stieltjes transforms, fixed-point equations, deterministic equivalents, and asymptotic SINR analysis.
+  \item Advanced wireless architectures: cell-free massive MIMO, macro-diversity, near-field propagation and beam focusing, XL-MIMO, and reconfigurable intelligent surfaces.
+\end{itemize}
+
+\subsection*{Coursework}
+The supplied problem sets develop analytical skills in propagation modeling, coverage and outage calculations, fading statistics, diversity analysis, mutual information, and channel capacity. They also include empirical path-loss fitting, for which MATLAB is permitted, and a paper-based study of intelligent reflecting surfaces and their propagation models.
+
+\subsection*{References and course materials}
+\begin{itemize}
+  \item R. Amiri and M. M. Mojahedian, \emph{Wireless Communications}, lecture notes on diversity, MIMO, multiuser systems, massive MIMO, random-matrix theory, and advanced wireless architectures, Sharif University of Technology.
+  \item L. Zheng and D. Tse, ``Diversity and Multiplexing: A Fundamental Tradeoff in Multiple-Antenna Channels,'' \emph{IEEE Transactions on Information Theory}, 2003, cited in the session 13 notes.
+  \item \"O. \"Ozdogan, E. Bj\"ornson, and E. G. Larsson, ``Intelligent Reflecting Surfaces: Physics, Propagation, and Pathloss Modeling,'' \emph{IEEE Wireless Communications Letters}, 2020, assigned in Homework 1.
+\end{itemize}
+
+
+\end{document}
