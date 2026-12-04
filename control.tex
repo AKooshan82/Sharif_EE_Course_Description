@@ -1,10 +1,10 @@
-% Subject course descriptions summarized from the cited official Sharif course pages.
-% Compile this subfile independently or compile course_descriptions_template.tex.
-\documentclass[course_descriptions_template.tex]{subfiles}
+% Course descriptions use the cited department pages and supplied control-course files.
+% Compile this subfile independently or compile main.tex.
+\documentclass[main.tex]{subfiles}
 
 \begin{document}
 
-% Catalog course 25707; source details recorded in catalog_import_audit.json.
+% Industrial Control Lab: catalog experiments and supporting supplied lecture outline.
 \section{Industrial Control Lab}
 
 \begingroup
@@ -18,24 +18,37 @@
 \endgroup
 
 \subsection*{Course description}
-Experiments introduce process instrumentation and controller implementation for level, flow, pressure, and temperature regulation.
+This laboratory develops practical skills in industrial process instrumentation and feedback control through experiments on liquid level, flow, pressure, and temperature. Students calibrate sensors and actuators, connect process measurements to controller implementation, and evaluate the performance of on-off and continuous controllers. The supplied Industrial Control Systems outline provides supporting theory in process identification, digital PID control, disturbance rejection, estimation, and sensor integration.
 
-\subsection*{Course outline}
+\subsection*{Laboratory experiments}
 \begin{itemize}
-  \item Pump, valve, flowmeter, and level-sensor calibration.
-  \item On-off and P/PI/PID control of level and flow.
-  \item Pressure sensing and pneumatic-valve control.
-  \item Temperature measurement, heat-flow regulation, and controller tuning.
+  \item Process-control equipment and interfaces; calibration of centrifugal pumps, servo and solenoid valves, flowmeters, and level sensors.
+  \item Liquid-level regulation using on-off, proportional, PI, and PID controllers.
+  \item Flow regulation with proportional, PI, and PID controllers.
+  \item Pressure and differential-pressure sensor calibration, pneumatic valves, and P/PI/PD/PID pressure control.
+  \item Temperature-rig instrumentation, temperature and flow measurements, control-valve calibration, and temperature regulation using secondary flow and P/PI/PID controllers.
+\end{itemize}
+
+\subsection*{Supporting industrial-control topics}
+The supplied outline for the associated Industrial Control Systems course covers:
+\begin{itemize}
+  \item Linear and digital control review; process models obtained from step responses, the area method, MATLAB identification tools, and approximation of high-order models.
+  \item Digital PID implementation, operational considerations, controller design, and tuning methods.
+  \item Observer-based control and active disturbance rejection; continuous-time and discrete-time linear ADRC for first- and second-order systems, with stability analysis.
+  \item Least-squares estimation, linear and extended Kalman filtering, online parameter estimation, and sensor fusion.
+  \item Attitude representations using Euler angles, transformation matrices, and quaternions; IMU sensing and electrical and software aspects of controller implementation.
+  \item Introductory extremum-seeking and secure-control concepts.
 \end{itemize}
 
 \subsection*{References}
 \begin{itemize}
-  \item Feedback, "Process Control Trainer: Temperature Control Workbook"
-  \item Feedback, "Process Control Trainer: Level and Flow Control Workbook"
+  \item Feedback, \emph{Process Control Trainer: Temperature Control Workbook} and \emph{Level and Flow Control Workbook} (laboratory references).
+  \item K. J. \AA str\"om and T. H\"agglund, \emph{PID Controllers: Theory, Design, and Tuning}, ISA.
+  \item D. Simon, \emph{Optimal State Estimation: Kalman, $H_\infty$, and Nonlinear Approaches}, Wiley.
 \end{itemize}
 
 \subsection*{Source}
-{\small Sharif University of Technology, Department of Electrical Engineering: \url{https://www.ee.sharif.ir/en/courses/25707}.}
+{\small Laboratory metadata and experiments: Sharif University of Technology, Department of Electrical Engineering, \url{https://www.ee.sharif.ir/en/courses/25707}. Supporting theory: B. Ahi, \emph{Industrial Control Systems} (25791), Winter 2024, supplied file \nolinkurl{IndustrialControl_Outline.pdf}, pp. 1--2. The supplied outline describes the associated lecture course.}
 
 \clearpage
 
@@ -73,7 +86,7 @@ Students implement sampled-data controllers using real-time computer interfaces 
 
 \clearpage
 
-% Catalog course 25715; source details recorded in catalog_import_audit.json.
+% Modern Control Lab: supplied Modern Control Laboratory Manual.
 \section{Modern Control Lab}
 
 \begingroup
@@ -82,28 +95,49 @@ Students implement sampled-data controllers using real-time computer interfaces 
   Course code & 25-715 \\
   Credits & 1 \\
   Level & Undergraduate \\
-  Co-requisite & 25792 (Modern Control)
+  Co-requisite & 25792 (Modern Control) \\
+  Laboratory systems & Separately excited DC motor and analog second-order circuits \\
+  Implementation & Operational amplifiers, resistors, capacitors, and MATLAB
 \end{tabularx}
 \endgroup
 
 \subsection*{Course description}
-This laboratory realizes state-space control and estimation using analog electronic circuits and an electromechanical module.
+This laboratory connects state-space modeling and modern feedback design with physical circuit implementation. Using a DC-motor module and analog realizations of second-order systems, students identify plant dynamics, design reference-tracking controllers, and investigate load-disturbance rejection. Experiments progress from calibrated measurements and open-loop behavior to state feedback with static precompensation or integral action, Luenberger state estimation, and observer-based dynamic output feedback.
 
 \subsection*{Course outline}
 \begin{itemize}
-  \item DC-motor and tachogenerator modeling and state-space representation.
-  \item Instrumentation-amplifier design using operational amplifiers.
-  \item State feedback, output feedback, and speed-control experiments.
-  \item Luenberger observer construction and system realization.
+  \item \textbf{Measurement, calibration, and motor identification:}
+  \begin{itemize}
+    \item Laboratory instruments and the MAXON 2332.967 motor module; tachogenerator calibration and motor-current and speed measurements.
+    \item DC-motor transfer-function and state-space models, with armature current and angular velocity as states.
+    \item Steady-state input-output characteristics, dead-zone behavior, friction and inertia identification, frequency-response measurements, and MATLAB model fitting.
+    \item Open-loop speed regulation and the effect of load disturbances produced by the coupled generator.
+  \end{itemize}
+  \item \textbf{State-feedback reference tracking:}
+  \begin{itemize}
+    \item State-feedback gain selection and reference tracking using static precompensation and integral augmentation.
+    \item Analog gain, summing, and integrator circuits; three-op-amp instrumentation amplifiers for motor-current sensing.
+    \item OP07-based circuit implementation and evaluation of reference tracking, transient response, and constant or time-varying disturbance rejection.
+    \item Comparison of precompensated and integral-control structures under modeling uncertainty and load changes.
+  \end{itemize}
+  \item \textbf{System realization and state estimation:}
+  \begin{itemize}
+    \item Realization of a prescribed second-order transfer function using operational amplifiers, resistors, and capacitors.
+    \item Luenberger observer design, MATLAB simulation, and analog implementation; effects of observer gains on state-estimation dynamics.
+    \item Observer-based dynamic output feedback and reference tracking, including an optional combined tracking-and-estimation circuit exercise.
+  \end{itemize}
 \end{itemize}
+
+\subsection*{Practical work and reporting}
+The manual organizes the work into three experimental chapters, with a ten-session teaching sequence and two additional catch-up sessions. Each chapter requires preparatory analysis, circuit schematics and component selection, and a report based on measured responses. Students compare MATLAB predictions with experimental waveforms, document circuit realizations and component values, and analyze tracking accuracy, disturbance attenuation, and transient performance.
 
 \subsection*{References}
 \begin{itemize}
-  \item Ogata, Modern Control Engineering
+  \item A. Saadati Moghaddam, \emph{Modern Control Laboratory Manual}, Summer 1402 (2023), supplied file \nolinkurl{Manual.pdf}.
 \end{itemize}
 
 \subsection*{Source}
-{\small Sharif University of Technology, Department of Electrical Engineering: \url{https://www.ee.sharif.ir/en/courses/25715}.}
+{\small Supplied \emph{Modern Control Laboratory Manual}, \nolinkurl{Manual.pdf}, especially the objectives and teaching sequence on pp. 2--3 and experimental chapters on pp. 4--35. The description is translated and summarized from Persian. Course metadata: \url{https://www.ee.sharif.ir/en/courses/25715}.}
 
 \clearpage
 
